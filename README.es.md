@@ -1,6 +1,6 @@
 # Anti-De4dot
 
-Anti-De4dot protege los archivos binarios .NET del descompilador De4dot, protegiendo la propiedad intelectual del acceso no autorizado. Esta herramienta es independiente y no requiere módulos ni bibliotecas adicionales. Sin embargo, no es infalible y debe combinarse con otras medidas de seguridad.
+Anti-De4dot hace que los programas .NET sean más difíciles de procesar con el desofuscador de4dot. Añade definiciones de tipos con nombres aleatorios a una copia del programa y usa para ello la biblioteca dnlib. No es infalible, así que combínalo con otras medidas de protección.
 
 ## Traducción
 
@@ -25,6 +25,10 @@ Para ejecutar pruebas
 ```text
   Just open it or drop the application.
 ```
+
+## Uso educativo
+
+Este proyecto se publica para aprender. Úsalo solo en programas, cuentas, redes y servicios que sean tuyos o que tengas permiso para probar, y respeta sus condiciones y la ley que te corresponda. Este aviso explica el uso previsto y no cambia la licencia.
 
 ## Licencia
 
